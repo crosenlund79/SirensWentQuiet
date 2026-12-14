@@ -69,4 +69,4 @@ jobs:
         with:
           name: SirensWentQuiet-windows-${{ github.sha }}
           path: build/windows/
-          retention-days: 30
+          retention-days: 3
